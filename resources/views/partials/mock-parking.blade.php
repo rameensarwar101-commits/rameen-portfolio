@@ -1,0 +1,1 @@
+<div class="mk"><div class="ph"><strong class="sr">Smart Parking</strong><small>Lot A · tap a spot to reserve</small><div class="pg" id="pk"></div><div class="lg"><span>■ Free</span><span>■ Taken</span></div><div class="bt">Reserve spot</div></div></div>
